@@ -1,0 +1,6 @@
+{
+  "name": "Discipline OS",
+  "description": "AI-powered Discipline Operating System for managing focus, habits, study, workouts, and digital behavior.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
